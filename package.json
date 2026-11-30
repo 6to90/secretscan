@@ -1,6 +1,6 @@
 {
   "name": "secretscan",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Find leaked API keys, tokens and private keys in a project before you commit. Zero dependencies.",
   "type": "module",
   "bin": {
