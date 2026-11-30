@@ -1,5 +1,7 @@
 #!/usr/bin/env node
 // secretscan [dir] [--json] : find leaked API keys / private keys in a project. Zero dependencies.
+import { realpathSync } from "node:fs";
+import { fileURLToPath } from "node:url";
 import { readdirSync, readFileSync, statSync } from "node:fs";
 import { join } from "node:path";
 
@@ -50,7 +52,7 @@ export function scanDir(root) {
   return out;
 }
 
-if (import.meta.url === `file://${process.argv[1]}`) {
+if (process.argv[1] && realpathSync(process.argv[1]) === fileURLToPath(import.meta.url)) { // realpath: npx runs us through a symlink
   const args = process.argv.slice(2);
   const json = args.includes("--json");
   const hits = scanDir(args.find((a) => !a.startsWith("--")) ?? ".");
