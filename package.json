@@ -1,2 +1,33 @@
-{ "name": "secretscan", "version": "0.1.0", "description": "Find leaked API keys, tokens and private keys in a project before you commit. Zero dependencies.", "type": "module",
-  "bin": { "secretscan": "secretscan.mjs" }, "scripts": { "test": "node secretscan.test.mjs" }, "license": "MIT" }
+{
+  "name": "secretscan",
+  "version": "0.1.0",
+  "description": "Find leaked API keys, tokens and private keys in a project before you commit. Zero dependencies.",
+  "type": "module",
+  "bin": {
+    "secretscan": "secretscan.mjs"
+  },
+  "scripts": {
+    "test": "node secretscan.test.mjs"
+  },
+  "license": "MIT",
+  "files": [
+    "secretscan.mjs"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/6to90/secretscan.git"
+  },
+  "bugs": {
+    "url": "https://github.com/6to90/secretscan/issues"
+  },
+  "homepage": "https://github.com/6to90/secretscan#readme",
+  "keywords": [
+    "secrets",
+    "security",
+    "leak",
+    "cli"
+  ]
+}
